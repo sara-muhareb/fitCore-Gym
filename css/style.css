@@ -1,0 +1,549 @@
+ * {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ #hero {
+     margin-bottom: 50px;
+ }
+
+ .container {
+     width: 80%;
+     margin: 30px auto;
+     padding-top: 40px;
+
+ }
+
+ .hero-content {
+     width: 53%;
+     display: inline-block;
+
+ }
+
+ .hero-content h1 {
+     font-size: 60px;
+     font-weight: 700;
+     color: oklch(0.21 0.034 264.665);
+     line-height: 75px;
+     margin-bottom: 40px;
+ }
+
+ .hero-content p {
+     font-size: 20px;
+     font-weight: 400;
+     color: oklch(0.446 0.03 256.802);
+     line-height: 33px;
+     margin-bottom: 20px;
+ }
+
+ .hero-content .start-journey {
+     background-color: black;
+     color: white;
+     margin-right: 10px;
+ }
+
+ .btn-style {
+     padding: 15px 30px;
+     font-size: 18px;
+     font-weight: 500;
+     line-height: 28px;
+     border-radius: 10px;
+ }
+
+ .hero-content .learn-more {
+     background-color: rgb(255, 255, 255);
+     border: 2px solid rgba(208, 203, 203, 0.775);
+     box-shadow: none;
+
+ }
+
+ .hero-image {
+     width: 33%;
+     display: inline-block;
+ }
+
+ .hero-image img {
+     width: 100%;
+     border-radius: 20px;
+ }
+
+ .why-choose-us .container {
+     text-align: center;
+ }
+
+ .why-choose-us .container .title {
+     margin-bottom: 50px;
+ }
+
+ .why-choose-us .container .title h2 {
+     font-size: 36px;
+     font-weight: 700;
+     line-height: 40px;
+     color: oklch(0.21 0.034 264.665);
+     margin-bottom: 25px;
+ }
+
+ .why-choose-us .container .title p {
+     font-size: 20px;
+     font-weight: 400;
+     line-height: 28px;
+     color: oklch(0.446 0.03 256.802);
+ }
+
+ .benefit-cards {
+     margin-bottom: 45px;
+ }
+
+ .benefit-cards .card {
+     width: 28%;
+     display: inline-block;
+     padding: 20px;
+     border-radius: 15px;
+
+
+ }
+
+ .benefit-cards .card h3 {
+     font-size: 20px;
+     font-weight: 700;
+     line-height: 28px;
+     color: oklch(0.21 0.034 264.665);
+     margin-bottom: 10px;
+ }
+
+ .benefit-cards .card p {
+     font-size: 14px;
+     line-height: 23px;
+     font-weight: 400;
+     color: oklch(0.373 0.034 259.733);
+ }
+
+.box {
+     width: 60px;
+     height: 60px;
+     margin: 30px auto;
+     border-radius: 8px;
+     background-color: blue;
+     /* display: inline-block; */
+ }
+
+ .card .box .mini-box {
+     width: 30px;
+     height: 30px;
+     background-color: white;
+     border-radius: 5px;
+     display: inline-block;
+     margin: 15px auto;
+     border-radius: 8px;
+ }
+
+ .bg-blue {
+     background-color: #dbeafe;
+     margin-right: 20px;
+     border: 1px solid #2b5ea19a;
+ }
+
+ .bg-green {
+     background-color: #d0fae5;
+     margin-right: 20px;
+     border: 1px solid #52ae8098;
+
+ }
+
+ .bg-purple {
+     background-color: #f3e8ff;
+     border: 1px solid #704e918e;
+ }
+
+ .color-purple{
+    background-color: #9810fa;
+ }
+ .color-green{
+    background-color: #009966;
+ }
+.card .box .border-circle{
+    border-radius: 50%;
+ }
+
+ .image {
+     width: 47%;
+     display: inline-block;
+ }
+
+ .image img {
+     width: 100%;
+     border-radius: 15px;
+ }
+
+ .why-choose-us .container .more-benefits .content {
+     width: 47%;
+     display: inline-block;
+     text-align: left;
+     margin-left: 50px;
+ }
+
+ .content h3 {
+     font-size: 30px;
+     line-height: 36px;
+     font-weight: 700;
+     color: oklch(0.21 0.034 264.665);
+     margin-bottom: 20px;
+ }
+
+ .content h4 {
+     font-size: 20px;
+     line-height: 20px;
+     font-weight: 600;
+     color: oklch(0.21 0.034 264.665);
+     margin-bottom: 5px;
+ }
+
+ .content p {
+     font-size: 16px;
+     line-height: 20px;
+     font-weight: 400;
+     color: oklch(0.446 0.03 256.802);
+     margin-bottom: 20px;
+
+ }
+
+ /* .item-border{
+    display: inline-block;
+} */
+ .item {
+     width: 80%;
+     display: inline-block;
+ }
+
+ .border {
+     width: 5%;
+     height: 70px;
+     border-bottom: transparent;
+     border-top: transparent;
+     border-right: transparent;
+     border-left: 5px solid black;
+     display: inline-block;
+     margin-right: 0;
+ }
+
+ .testimonials {
+     background-color: rgb(252, 251, 251);
+     margin-top: 50px;
+ }
+
+ .testimonials .container .title {
+     text-align: center;
+ }
+
+ .testimonials .container .title h2 {
+     font-size: 36px;
+     font-weight: 700;
+     line-height: 40px;
+     color: oklch(0.21 0.034 264.665);
+     margin-bottom: 30px;
+ }
+
+ .testimonials .container .title p {
+     font-size: 20px;
+     font-weight: 400;
+     color: oklch(0.446 0.03 256.802);
+ }
+
+ .testimonials .container .reviews .card {
+     width: 28%;
+     float: left;
+     text-align: left;
+     margin: 40px 20px;
+     padding: 30px 10px;
+     border-radius: 10px;
+ }
+
+ .bg-card1 {
+     background-color: #eff6ff;
+     border: 1px solid rgba(0, 0, 255, 0.348);
+ }
+
+ .bg-card2 {
+     background-color: #ecfdf5;
+     border: 1px solid rgba(0, 128, 0, 0.288);
+ }
+
+ .bg-card3 {
+     background-color: #faf5ff;
+     border: 1px solid rgba(153, 1, 153, 0.304);
+ }
+
+ .clr-fix {
+     clear: both;
+ }
+
+ .testimonials .container .reviews .card .card-header {
+     width: 70%;
+ }
+
+ .testimonials .container .reviews .card .card-header .author-img {
+     width: 25%;
+     float: left;
+ }
+
+ .testimonials .container .reviews .card .card-header .author-img img {
+     width: 100%;
+     border-radius: 50%;
+ }
+
+ .testimonials .container .reviews .card .card-header .author-info {
+     float: right;
+ }
+
+ .testimonials .container .reviews .card .card-header .author-info h5 {
+     font-size: 18px;
+     font-weight: 700;
+     margin: 0;
+ }
+
+ .testimonials .container .reviews .card .author-info p {
+     color: oklch(0.446 0.03 256.802);
+     margin: 0;
+ }
+
+ .testimonials .container .statistics {
+     background-color: #f1f5f9;
+     border-radius: 20px;
+     padding: 30px 0;
+     border: 1px solid #c8cacc9f;
+ }
+
+ .testimonials .container .statistics .numbers {
+     width: 25%;
+     float: left;
+     text-align: center;
+ }
+
+ .testimonials .container .statistics .numbers span {
+     font-size: 36px;
+     font-weight: 700;
+ }
+
+ .testimonials .container .statistics .numbers p {
+     color: oklch(0.446 0.03 256.802);
+ }
+
+ .membership-form {
+     padding-top: 50px;
+     
+ }
+
+ .membership-form .container .title {
+     text-align: center;
+ }
+
+ .membership-form .container .title h2 {
+     font-size: 36px;
+     line-height: 40px;
+     font-weight: 700;
+ }
+
+ .membership-form .container .title p {
+     font-size: 20px;
+     font-weight: 400;
+     line-height: 28px;
+     color: oklch(0.446 0.03 256.802);
+ }
+
+ .membership-form .container {
+     width: 70%;
+     margin: auto;
+ }
+
+ .membership-form .container .form form {
+     background-color: #f9fafb;
+     padding: 40px;
+     margin-top: 50px;
+     border-radius: 10px;
+ }
+
+ .form .form-group .first-name {
+     width: 48%;
+     float: left;
+
+ }
+
+ .font-500 {
+     font-weight: 500;
+ }
+
+ .display-bl {
+     display: block;
+ }
+
+ .color-label {
+     color: oklch(0.373 0.034 259.733);
+     font-size: 18px;
+     line-height: 28px;
+     margin-bottom: 10px;
+ }
+
+ .form .form-group input.input-name {
+     width: 90%;
+     height: 50px;
+     border-radius: 10px;
+     border: 1px solid silver;
+     font-size: 18px;
+     padding-left: 20px;
+     background-color: #f9fafb;
+ }
+
+ .membership-form .container .form .form-group .last-name {
+     width: 48%;
+     float: left;
+     margin-left: 10px;
+ }
+
+ .form label {
+     font-size: 18px;
+     font-weight: 500;
+     line-height: 28px;
+     color: oklch(0.373 0.034 259.733);
+     margin-bottom: 20px;
+ }
+
+ .form input {
+     width: 100%;
+     height: 60px;
+     font-size: 18px;
+     line-height: 28px;
+     border-radius: 10px;
+     border: 1px solid silver;
+     background-color: #f9fafb;
+     padding-left: 20px;
+     margin: 20px auto;
+ }
+
+ .select-textarea {
+     display: block;
+     width: 100%;
+     height: 80px;
+     font-size: 18px;
+     line-height: 28px;
+     border-radius: 10px;
+     border: 1px solid silver;
+     background-color: #f9fafb;
+     padding-left: 20px;
+     margin: 10px auto;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     padding-top: 10px;
+ }
+
+ .form button {
+     width: 100%;
+     text-align: center;
+     background-color: black;
+     color: white;
+     height: 60px;
+     font-size: 20px;
+     line-height: 28px;
+     font-weight: 500;
+     border-radius: 7px;
+ }
+
+ .agree-to-join {
+     text-align: center;
+     color: oklch(0.446 0.03 256.802);
+     font-size: 14px;
+     font-weight: 400;
+     line-height: 20px;
+     margin-top: 20px;
+ }
+
+ .footer {
+     background-color: #101828;
+     width: 100%;
+     padding: 50px;
+ }
+
+ .footer .content .float-left {
+     float: left;
+     margin: 0 20px;
+ }
+
+ .footer-info {
+     width: 50%;
+ }
+
+ .quick-links {
+     width: 18%;
+ }
+
+ .contact-info {
+     width: 18%;
+ }
+
+ .footer .content .float-left h3 {
+     color: white;
+     font-size: 30px;
+     font-weight: 700;
+     line-height: 36px;
+ }
+
+ .footer .content .contact-info h5 {
+     color: white;
+     font-weight: 500;
+     font-size: 16px;
+     margin-top: 10px;
+     margin-bottom: 10px;
+ }
+
+ .footer p {
+     font-size: 18px;
+     line-height: 29px;
+     color: oklch(0.707 0.022 261.325);
+ }
+
+ .footer a {
+     text-decoration: none;
+     display: inline-block;
+     margin-right: 15px;
+     margin-top: 20px;
+     color: oklch(0.707 0.022 261.325);
+     font-size: 18px;
+ }
+
+ .footer .content {
+    padding-bottom: 40px;
+     border-bottom: 1px solid #eeeeee;
+ }
+
+ .footer .quick-links a {
+     display: block;
+     font-size: 16px;
+     line-height: 24px;
+ }
+
+ .footer .contact-info a {
+     display: inline-block;
+     margin-top: 5px;
+ }
+ .copyright{
+    color: oklch(0.551 0.027 264.364);
+    padding-top: 30px;
+ }
+ .copyright p{
+     font-size: 14px;
+    line-height: 20px;
+    float: left;
+ }
+ .copyright .links{
+    float: right;
+ }
+ .copyright .links a{
+    font-size: 14px;
+    line-height: 20px;
+    margin-top: 0;
+ }
+
+ 
